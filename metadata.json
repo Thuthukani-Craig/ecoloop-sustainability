@@ -1,0 +1,6 @@
+{
+  "name": "EcoLoop Sustainability",
+  "description": "Premium e-commerce and logistics platform for high-end food waste recycling products, active compost systems, residential/commercial organic waste collection, and sustainability auditing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
